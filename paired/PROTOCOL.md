@@ -1,0 +1,9 @@
+# Follow-up to phases 11–15 · change one potential prize
+
+This follow-up was designed after scoring the retrospective rule comparison. It adds a fresh assistant demonstration and a reusable human form within the original 5,000 phases. No new human observers were recruited.
+
+Instruction: “For each row choose the hypothetical option you would select. Write A or B for every row. Assume the stated probabilities and amounts are accurate. There is no payout.” The response session authored the design, knows which hypotheses are compared, and answers the displayed choices without a solver or pairing key. This design measures stated choices under these instructions. A human replication should use new random orders and neutral administrators, a prospectively set participant count, counterbalanced sides and a consent process appropriate to the study.
+
+Cross sure amount (6, 10, 14), gap between sure amount and worst possible outcome (4 or 8), and high-outcome probability (25% or 50%). In each of the 12 pairs change only the high outcome's magnitude within the risky option. Its expected payoff changes from one unit below to one unit above the sure option. Its worst outcome stays below the sure outcome; its best stays above. Presentation sides and item order are randomized. Save the 24 decisions before reading the key. SHA-256 of the decoded seed: 9b8f85b71faafde1ea6a0ff9af4e720123d132dea5f3b8216f3073c180f7de21.
+
+Primary endpoint is the number of pairs in which the session chose the sure option in the lower-mean version and the risky option in the higher-mean version. Report all four transition types, and the number of individual choices consistent with each rule. The existing 60-problem archive supplies the human comparison for that archive only. No human result exists for these new pairs.
