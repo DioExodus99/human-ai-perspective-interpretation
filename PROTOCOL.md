@@ -1,0 +1,17 @@
+# First study protocol · phases 1–5,000
+
+Joe Lewis proposed that people and AI might reach the same answer through different interpretations. Start with a case where rival explanations can be written down before inspecting their contrasts. Borrow the 60 previously frozen A/B responses and matched human choice rates in the UAD comparison archive. Its overall scores were already public. This is a retrospective reanalysis using existing observations. Each archived assistant choice was a single hypothetical response; the human measures aggregate repeated decisions. One choice cannot identify an individual's reasoning.
+
+For each of the 60 Choices13k problems compare five explicit rules in this order: maximize expected payoff, worst possible outcome, best possible outcome, probability of a strictly positive payoff, and probability of reaching at least the pooled midpoint of the smallest and largest available outcomes. Ignore outcomes with zero chance. Use half-credit for a policy tie (absolute statistic difference ≤1e−9). Pair the rules in list order. All calculations give one vote per problem. Human agreement uses the published fraction of B responses; definite human majorities exclude exact 50/50 ties.
+
+Cross 10 rule pairs, five problem groups (all, possible loss, no possible loss, at least one sure option, neither option sure), five minimum majority fractions (.50, .55, .60, .65, .70, inclusive), four policy relations (all, both decisive and agree, both decisive and differ, exactly one tied), and five endpoints below, last index fastest. The four robustness checks omit each of four blocks in turn; block equals original UAD phase minus 533 modulo four. Missing denominators stay missing. Publish item traces and exact support sizes, including empty branches, to prevent an unsupported cell from appearing to confirm anything.
+
+1. Can the session and the human majority agree? Fraction of items with the same choice.
+2. How often would a sampled recorded human choice match the session? Mean matching share across items.
+3. Which items allow both the session and the human majority to follow the first rule? Expected joint match if the rule breaks a tie with one fair coin shared across both comparisons.
+4. Where does the first rule fit the session better than the second? Difference in mean choice matches.
+5. Would the first rule fit the human responses better than the second? Difference in mean agreement with human choice rates.
+
+Primary: mean-payoff versus worst-outcome rule, all groups combined, majority threshold .50, both rules decisive and opposed. Show all five endpoints and their denominators. Use agreement items as a contrast. Set aside mechanism attribution until independently varied cases distinguish rules. A proposed future experiment will specify one intervention that reverses only one prediction and one factor held fixed, along with both human and AI instructions. Word-order contrast: “Do interpretations predict choices?” / “Do choices predict interpretations?” These use the same four words; the second question needs more evidence than observing matching choices. A phase reader will expose the eight methodological perspectives and four deletion checks.
+
+Sources: Peterson et al., Choices13k commit 821ae7e88386b508ebb46fae76fac63cb62ec876 (data hashes in the runner), and UAD commit 9c80334f57c919f6ba4cf5781b7a69e83351bb77. Download the upstream inputs on demand and verify their hashes. The two repositories maintain separate numbering.
