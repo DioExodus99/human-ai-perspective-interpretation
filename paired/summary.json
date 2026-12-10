@@ -1,0 +1,14 @@
+{
+  "pairs": 12,
+  "transitions": {
+    "sure_to_sure": 0,
+    "sure_to_risky": 12,
+    "risky_to_sure": 0,
+    "risky_to_risky": 0
+  },
+  "rule_matches_out_of_24": {
+    "mean": 24,
+    "floor": 12,
+    "ceiling": 12
+  }
+}

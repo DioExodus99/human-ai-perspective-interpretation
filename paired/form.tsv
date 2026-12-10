@@ -1,0 +1,25 @@
+id	A	B
+P01	25% of 30; 75% of 2	sure 10
+P02	25% of 22; 75% of 10	sure 14
+P03	sure 14	50% of 16; 50% of 10
+P04	sure 6	25% of 14; 75% of 2
+P05	sure 6	50% of 12; 50% of 2
+P06	50% of 12; 50% of 6	sure 10
+P07	25% of 22; 75% of 2	sure 6
+P08	sure 6	50% of 12; 50% of -2
+P09	25% of 30; 75% of 10	sure 14
+P10	50% of 20; 50% of 2	sure 10
+P11	sure 14	50% of 24; 50% of 6
+P12	sure 6	50% of 8; 50% of 2
+P13	25% of 42; 75% of 6	sure 14
+P14	50% of 20; 50% of 6	sure 14
+P15	25% of 34; 75% of 6	sure 14
+P16	sure 10	25% of 26; 75% of 6
+P17	25% of 38; 75% of 2	sure 10
+P18	50% of 20; 50% of 10	sure 14
+P19	25% of 18; 75% of 6	sure 10
+P20	50% of 16; 50% of -2	sure 6
+P21	50% of 16; 50% of 2	sure 10
+P22	sure 10	50% of 16; 50% of 6
+P23	25% of 26; 75% of -2	sure 6
+P24	25% of 34; 75% of -2	sure 6

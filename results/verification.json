@@ -1,0 +1,6 @@
+{
+  "phases": 5000,
+  "delete_block_checks": 20000,
+  "empty_phases": 580,
+  "max_residual": 4.986011603591578e-13
+}
